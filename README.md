@@ -2,6 +2,10 @@
 
 A two-player turn-based board game built with SFML where players move colored beads on a 6x6 grid, aiming to create a line of 4 beads of their color.
 
+# Developers
+- Aaleen Fatima
+- Mariyam Akram
+
 ## Features
 
 - **2-Player Gameplay** – Red vs Green, turn-based
